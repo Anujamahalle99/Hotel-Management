@@ -1,0 +1,352 @@
+/* php/assets/css/confirmation.css */
+
+.confirmation-page {
+  width: 100%;
+  padding: 130px 30px 80px;
+  background-color: var(--bg-primary);
+  display: flex;
+  justify-content: center;
+  margin-top: -90px;
+}
+
+.confirmation-wrapper {
+  max-width: 700px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Header receipt card */
+.receipt-header-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-md);
+  padding: 40px;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  position: relative;
+}
+
+.celebration-badge {
+  background: var(--gold-gradient);
+  color: var(--text-dark);
+  width: 55px;
+  height: 55px;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  box-shadow: var(--gold-glow);
+}
+
+.receipt-header-card h2 {
+  font-family: var(--font-title);
+  font-size: 28px;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.receipt-header-card p {
+  font-size: 15px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.order-date-label {
+  font-size: 11px;
+  color: var(--text-secondary);
+  opacity: 0.8;
+  display: block;
+}
+
+/* Real-time tracker */
+.tracker-timeline-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-md);
+  padding: 40px;
+  box-shadow: var(--shadow-md);
+}
+
+.timeline-progress-bar-wrapper {
+  position: relative;
+  margin: 50px 0 35px;
+  padding: 0 10px;
+}
+
+.timeline-steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 10;
+}
+
+.timeline-step-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.step-circle {
+  width: 44px;
+  height: 44px;
+  background-color: var(--bg-primary);
+  border: 2px solid var(--border-dark);
+  color: var(--text-secondary);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-normal);
+}
+
+.step-name {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-secondary);
+  text-align: center;
+  transition: color var(--transition-normal);
+}
+
+.timeline-step-node.completed .step-circle {
+  background: var(--gold-gradient);
+  border-color: transparent;
+  color: var(--text-dark);
+  box-shadow: var(--gold-glow);
+}
+
+.timeline-step-node.completed .step-name {
+  color: var(--gold-primary);
+}
+
+.timeline-step-node.active .step-circle {
+  border-color: var(--gold-primary);
+  color: var(--gold-primary);
+  animation: goldPulse 2s infinite;
+}
+
+.timeline-step-node.active .step-name {
+  color: var(--text-primary);
+}
+
+/* Background lines */
+.progress-bg-line {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--border-dark);
+  z-index: 1;
+}
+
+.progress-fill-line {
+  height: 100%;
+  background: var(--gold-gradient);
+  transition: width var(--transition-slow);
+}
+
+.tracker-status-description {
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.tracker-status-description p.success-txt {
+  color: var(--status-success);
+  font-weight: 600;
+}
+
+/* Order receipt */
+.order-receipt-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-md);
+  padding: 40px;
+  box-shadow: var(--shadow-md);
+}
+
+.order-receipt-card h4 {
+  font-family: var(--font-title);
+  font-size: 18px;
+  color: var(--text-primary);
+  margin-bottom: 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  padding-bottom: 8px;
+}
+
+.receipt-address-details {
+  margin-bottom: 30px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.receipt-address-details p {
+  color: var(--text-secondary);
+}
+
+.receipt-address-details p strong {
+  color: var(--text-primary);
+}
+
+.receipt-items-table {
+  margin-bottom: 30px;
+}
+
+.receipt-item-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 10px 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.05);
+}
+
+.receipt-item-row:last-child {
+  border-bottom: none;
+}
+
+.item-name-qty strong {
+  color: var(--gold-primary);
+  margin-left: 5px;
+}
+
+.item-total-cost {
+  color: var(--text-primary);
+}
+
+.receipt-summary-footer {
+  background-color: var(--bg-primary);
+  padding: 20px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.summary-row.total-amount-row {
+  font-size: 16px;
+  color: var(--text-primary);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 10px;
+}
+
+/* Actions layout */
+.confirmation-page-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.my-account-btn {
+  flex: 1;
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-dark);
+  padding: 15px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+  text-align: center;
+}
+
+.my-account-btn:hover {
+  border-color: var(--text-primary);
+}
+
+.continue-ordering-btn {
+  flex: 1;
+  background: var(--gold-gradient);
+  color: var(--text-dark);
+  border: none;
+  padding: 15px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: box-shadow var(--transition-fast);
+  text-align: center;
+}
+
+.continue-ordering-btn:hover {
+  box-shadow: var(--gold-glow);
+}
+
+/* Loading and error pages */
+.track-loading-container,
+.track-error-container {
+  padding: 150px 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+  gap: 20px;
+}
+
+.track-error-container h2 {
+  font-family: var(--font-title);
+  font-size: 26px;
+  color: var(--text-primary);
+}
+
+.track-error-container p {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.go-back-menu-btn {
+  background: var(--gold-gradient);
+  color: var(--text-dark);
+  border: none;
+  padding: 12px 25px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+
+@media (max-width: 576px) {
+  .receipt-header-card, .tracker-timeline-card, .order-receipt-card {
+    padding: 25px;
+  }
+  .step-circle {
+    width: 36px;
+    height: 36px;
+  }
+  .step-name {
+    font-size: 9px;
+  }
+  .progress-bg-line {
+    top: 18px;
+  }
+  .confirmation-page-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

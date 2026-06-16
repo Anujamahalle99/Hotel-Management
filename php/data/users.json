@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "3hk2jam0amqcq4h5l",
+    "createdAt": "2026-06-13T19:03:43.833Z",
+    "updatedAt": "2026-06-13T19:03:43.834Z",
+    "name": "Alexander Sterling",
+    "email": "admin@luxury.com",
+    "password": "$2a$10$JauTxd.bP1Jim9Rrju72kuC5ktMxrdssZKDx2VN0KChUgwQndMFZG",
+    "role": "admin",
+    "phone": "+1 (555) 019-2834",
+    "address": "100 Golden Crest Plaza, Suite 900"
+  },
+  {
+    "_id": "0i5mgvmhwmqcq4h5m",
+    "createdAt": "2026-06-13T19:03:43.834Z",
+    "updatedAt": "2026-06-13T19:03:43.834Z",
+    "name": "Victoria Vance",
+    "email": "guest@luxury.com",
+    "password": "$2a$10$JauTxd.bP1Jim9Rrju72kukldWieQ201Gzxdnfdo4/dNPFyqUyhE.",
+    "role": "user",
+    "phone": "+1 (555) 014-9988",
+    "address": "742 Evergreen Terrace, Springfield"
+  }
+]
